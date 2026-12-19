@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330">
+<rect width="940" height="330" rx="12" fill="#102336"/>
+<g font-family="Arial,sans-serif" fill="#fff" font-size="18">
+<text x="32" y="38">TILEGEN  /  3000 × 2400 mm</text>
+<text x="428" y="38">MHGEN  /  Circular chamber</text>
+<g transform="translate(38 62) scale(.09)" stroke="#102336" stroke-width="22">
+<rect width="3000" height="2400" fill="#ffda43"/>
+<rect width="2406" height="1804" fill="#ff7f00"/>
+<path d="M601 0V2400M1203 0V2400M1805 0V2400M2407 0V2400M0 601H3000M0 1203H3000M0 1805H3000"/>
+</g>
+<g stroke="#61d9df" fill="none" stroke-width="2">
+<circle cx="517" cy="170" r="72"/><circle cx="517" cy="170" r="64"/><circle cx="517" cy="170" r="48"/><circle cx="517" cy="170" r="24"/>
+<g transform="translate(746 72)" fill="#23475c">
+<rect x="-72" y="176" width="144" height="20"/><rect x="-64" y="16" width="16" height="160"/><rect x="48" y="16" width="16" height="160"/><rect x="-64" width="40" height="16"/><rect x="24" width="40" height="16"/>
+</g></g>
+<g font-size="16" fill="#d6e4ee"><text x="38" y="307">12 full tiles · 8 cut pieces</text><text x="438" y="307">Plan · Ø1200 clear</text><text x="658" y="307">Section · 2450 overall</text></g></g></svg>
